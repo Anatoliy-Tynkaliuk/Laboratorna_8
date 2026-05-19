@@ -1,0 +1,14 @@
+C:\Users\anato\source\repos\Laboratorna_8\Laboratorna_8\bin\Debug\net10.0\Laboratorna_8.exe
+C:\Users\anato\source\repos\Laboratorna_8\Laboratorna_8\bin\Debug\net10.0\Laboratorna_8.deps.json
+C:\Users\anato\source\repos\Laboratorna_8\Laboratorna_8\bin\Debug\net10.0\Laboratorna_8.runtimeconfig.json
+C:\Users\anato\source\repos\Laboratorna_8\Laboratorna_8\bin\Debug\net10.0\Laboratorna_8.dll
+C:\Users\anato\source\repos\Laboratorna_8\Laboratorna_8\bin\Debug\net10.0\Laboratorna_8.pdb
+C:\Users\anato\source\repos\Laboratorna_8\Laboratorna_8\obj\Debug\net10.0\Laboratorna_8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anato\source\repos\Laboratorna_8\Laboratorna_8\obj\Debug\net10.0\Laboratorna_8.AssemblyInfoInputs.cache
+C:\Users\anato\source\repos\Laboratorna_8\Laboratorna_8\obj\Debug\net10.0\Laboratorna_8.AssemblyInfo.cs
+C:\Users\anato\source\repos\Laboratorna_8\Laboratorna_8\obj\Debug\net10.0\Laboratorna_8.csproj.CoreCompileInputs.cache
+C:\Users\anato\source\repos\Laboratorna_8\Laboratorna_8\obj\Debug\net10.0\Laboratorna_8.dll
+C:\Users\anato\source\repos\Laboratorna_8\Laboratorna_8\obj\Debug\net10.0\refint\Laboratorna_8.dll
+C:\Users\anato\source\repos\Laboratorna_8\Laboratorna_8\obj\Debug\net10.0\Laboratorna_8.pdb
+C:\Users\anato\source\repos\Laboratorna_8\Laboratorna_8\obj\Debug\net10.0\Laboratorna_8.genruntimeconfig.cache
+C:\Users\anato\source\repos\Laboratorna_8\Laboratorna_8\obj\Debug\net10.0\ref\Laboratorna_8.dll

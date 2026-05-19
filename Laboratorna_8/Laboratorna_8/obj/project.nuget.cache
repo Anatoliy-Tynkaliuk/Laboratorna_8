@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "dgSpecHash": "SWMlgJxCKQg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\anato\\source\\repos\\Laboratorna_8\\Laboratorna_8\\Laboratorna_8.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\anato\\.nuget\\packages\\system.text.encoding.codepages\\10.0.8\\system.text.encoding.codepages.10.0.8.nupkg.sha512",
+    "C:\\Users\\anato\\.nuget\\packages\\system.threading.tasks.dataflow\\10.0.8\\system.threading.tasks.dataflow.10.0.8.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference System.Threading.Tasks.Dataflow will not be pruned. Consider removing this package from your dependencies, as it is likely unnecessary.",
+      "projectPath": "C:\\Users\\anato\\source\\repos\\Laboratorna_8\\Laboratorna_8\\Laboratorna_8.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\anato\\source\\repos\\Laboratorna_8\\Laboratorna_8\\Laboratorna_8.csproj",
+      "libraryId": "System.Threading.Tasks.Dataflow",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference System.Text.Encoding.CodePages will not be pruned. Consider removing this package from your dependencies, as it is likely unnecessary.",
+      "projectPath": "C:\\Users\\anato\\source\\repos\\Laboratorna_8\\Laboratorna_8\\Laboratorna_8.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\anato\\source\\repos\\Laboratorna_8\\Laboratorna_8\\Laboratorna_8.csproj",
+      "libraryId": "System.Text.Encoding.CodePages",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
